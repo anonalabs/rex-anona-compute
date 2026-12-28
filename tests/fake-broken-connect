@@ -1,0 +1,2 @@
+#!/bin/sh
+FAKE_CONNECT_EXIT=7 exec "$(dirname "$0")/fake-cli" "$@"

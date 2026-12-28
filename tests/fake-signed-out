@@ -1,0 +1,2 @@
+#!/bin/sh
+FAKE_FAIL=create exec "$(dirname "$0")/fake-cli" "$@"
