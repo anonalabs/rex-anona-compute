@@ -13,6 +13,16 @@ anona-compute login
 
 ## Install
 
+With [rexpkg](https://github.com/bedirhangull/rexpkg), once the plugin is listed in the [community registry](https://rexpluginmarketplace.com):
+
+```sh
+rexpkg install anona-compute
+```
+
+Options then go in `rexpkg/options.lua`, under `anona-compute`.
+
+Or by hand:
+
 ```sh
 git clone https://github.com/anonalabs/rex-anona-compute ~/.config/rex/plugins/anona-compute
 ```
